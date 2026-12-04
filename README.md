@@ -206,6 +206,10 @@ Looks pretty, and is focus more on a platform for large event / conference organ
 Brazilian newcomer focused on fests, confs, meetups and fairs (as themselves are saying). With several existing meetup groups.
 The platform is focused on the brazilian market (for now), and looks good.
 
+### [Mingle](https://hellomingle.app)
+
+Mobile app (iOS and Android) where events show up in a local feed for everyone nearby, with no group to join first. Hosts get RSVPs, waitlist, check-in, event chat and broadcasts; attendees use it free. Hosting is a paid subscription (about $4/month or $30/year, with a free first month), so there is no per-RSVP fee. Currently US-focused. Full comparison: [Meetup alternative](https://hellomingle.app/meetup-alternative).
+
 ---
 
 ## Competitors Launching Soon
